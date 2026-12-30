@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f0e6">
+    <meta name="description" content="Nira Tech presents Morrow & Moss, a neighborhood café for slow mornings and really good things in a cup.">
+    <title>Nira Tech · Morrow & Moss — A little more morning</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <div class="announcement">
+      <span data-i18n="announcement">GOOD THINGS TAKE A LITTLE TIME</span>
+      <span class="announcement-dot" aria-hidden="true">✳</span>
+      <span>OPEN DAILY, 7:30 AM — 5 PM</span>
+    </div>
+    <header class="site-header">
+      <a class="wordmark" href="#home" aria-label="Nira Tech home">
+        <span class="wordmark-icon" aria-hidden="true">n<span>✳</span></span>
+        <span>NIRA TECH</span>
+      </a>
+      <button class="mobile-menu-toggle" aria-label="Open navigation" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#menu" data-i18n="navMenu">THE MENU</a>
+        <a href="#story" data-i18n="navStory">OUR LITTLE WORLD</a>
+        <a href="#visit" data-i18n="navVisit">FIND US</a>
+      </nav>
+      <div class="header-actions">
+        <button class="language-trigger" type="button" data-open-language aria-label="Change language">EN</button>
+        <button class="theme-trigger" type="button" data-toggle-theme aria-label="Switch to dark mode"><span class="theme-icon" aria-hidden="true">◐</span><span class="theme-label">DARK</span></button>
+        <button class="account-trigger" type="button" data-open-auth data-i18n="signIn">Sign in</button>
+        <button class="bag-trigger" type="button" data-open-cart aria-label="Open your bag">
+          <span data-i18n="yourBag">YOUR BAG</span><span class="bag-count" aria-live="polite">0</span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-star">✳</span> <span data-i18n="heroEyebrow">YOUR NEIGHBORHOOD, SLOWER</span></p>
+          <h1 data-i18n-html="heroTitle">A little more<br><em>morning.</em></h1>
+          <p class="hero-description" data-i18n="heroDescription">Good coffee. Warm bread. A window seat you didn't know you needed. Come as you are; stay a little longer.</p>
+          <div class="hero-actions">
+            <a class="button button-dark" href="#menu"><span data-i18n="heroMenu">SEE WHAT'S BREWING</span> <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="#visit"><span data-i18n="heroVisit">COME FIND US</span> <span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="hero-note">
+            <span class="note-stamp">GOOD<br>THINGS<br>GROW</span>
+            <span data-i18n-html="heroNote">Thoughtfully sourced.<br>Lovingly made. Never rushed.</span>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-photo"></div>
+          <div class="photo-caption"><span>01 / 04</span><span data-i18n="photoCaption">THE FIRST CUP IS YOURS</span></div>
+          <div class="sun-stamp" aria-label="Made of good mornings"><span>MADE OF<br>GOOD MORNINGS</span><b>✳</b></div>
+        </div>
+        <div class="hero-bottom">
+          <span data-i18n="heroBottom">EST. WHEN WE NEEDED A GOOD CUP</span>
+          <span class="scroll-hint"><span data-i18n="scrollHint">SCROLL A LITTLE</span> <span aria-hidden="true">↓</span></span>
+          <span>35° 41' N&nbsp; / &nbsp;139° 42' E</span>
+        </div>
+      </section>
+
+      <section class="ticker" aria-label="Our philosophy">
+        <div class="ticker-track" aria-hidden="true">
+          <span data-i18n="tickerCoffee">COFFEE FOR THE IN-BETWEEN</span><b>✳</b><span data-i18n="tickerSong">STAY FOR ONE MORE SONG</span><b>✳</b>
+          <span data-i18n="tickerCoffee">COFFEE FOR THE IN-BETWEEN</span><b>✳</b><span data-i18n="tickerSong">STAY FOR ONE MORE SONG</span><b>✳</b>
+        </div>
+      </section>
+
+      <section class="menu-section section-pad" id="menu">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow" data-i18n="menuEyebrow">MADE HERE, FOR HERE</p>
+            <h2 data-i18n-html="menuTitle">Today's <em>good things.</em></h2>
+          </div>
+          <p class="section-aside" data-i18n-html="menuAside">A small menu with a big heart.<br>Everything made fresh, every day.</p>
+        </div>
+        <div class="menu-filters" role="group" aria-label="Filter menu">
+          <button class="filter-chip is-active" data-filter="all" type="button"><span data-i18n="filterAll">ALL THE GOOD STUFF</span> <span>14</span></button>
+          <button class="filter-chip" data-filter="coffee" type="button"><span data-i18n="filterCoffee">COFFEE</span> <span>05</span></button>
+          <button class="filter-chip" data-filter="from-the-oven" type="button"><span data-i18n="filterOven">FROM THE OVEN</span> <span>07</span></button>
+          <button class="filter-chip" data-filter="brunch" type="button"><span data-i18n="filterBrunch">BRUNCH</span> <span>02</span></button>
+          <span class="menu-price-note" data-i18n="priceNote">PRICES IN INDIAN RUPEES</span>
+        </div>
+        <div class="menu-grid">
+          <article class="menu-card" data-category="coffee">
+            <div class="menu-image menu-image-cloud">
+              <span class="menu-label" data-i18n="labelCloud">THE HOUSE FAVORITE</span>
+              <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=85" alt="A creamy iced coffee with a swirl of milk">
+              <button class="add-item" data-add="cloud-nine" type="button" aria-label="Add Cloud Nine to your bag">+</button>
+            </div>
+            <div class="menu-card-title"><h3>Cloud Nine</h3><span class="price-tag">₹190</span></div>
+            <p data-i18n="descCloud">Double espresso, honey oat milk, a soft cloud of vanilla cream.</p>
+            <button class="recipe-trigger" type="button" data-i18n="recipeButton">HOW IT'S MADE</button>
+          </article>
+          <article class="menu-card" data-category="coffee">
+            <div class="menu-image menu-image-latte">
+              <span class="menu-label" data-i18n="labelLatte">A LITTLE NUTTY</span>
+              <img src="https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?auto=format&fit=crop&w=800&q=85" alt="Freshly poured latte with delicate latte art">
+              <button class="add-item" data-add="brown-butter" type="button" aria-label="Add Brown Butter Latte to your bag">+</button>
+            </div>
+            <div class="menu-card-title"><h3>Brown Butter Latte</h3><span class="price-tag">₹175</span></div>
+            <p data-i18n="descLatte">Our silky espresso with brown-butter syrup and a pinch of flaky salt.</p>
+            <button class="recipe-trigger" type="button" data-i18n="recipeButton">HOW IT'S MADE</button>
+          </article>
+          <article class="menu-card" data-category="coffee">
+            <div class="menu-image menu-image-coldbrew">
+              <span class="menu-label" data-i18n="labelColdBrew">SUNSHINE IN A GLASS</span>
+              <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=800&q=85" alt="Iced cold brew in a glass">
+              <button class="add-item" data-add="orange-blossom" type="button" aria-label="Add Orange Blossom Cold Brew to your bag">+</button>
+            </div>
+            <div class="menu-card-title"><h3>Orange Blossom Cold Brew</h3><span class="price-tag">₹160</span></div>
+            <p data-i18n="descColdBrew">Sixteen-hour steep, orange blossom water, and a tiny bit of magic.</p>
+            <button class="recipe-trigger" type="button" data-i18n="recipeButton">HOW IT'S MADE</button>
+          </article>
+          <article class="menu-card" data-category="from-the-oven">
+            <div class="menu-image menu-image-cookie">
+              <span class="menu-label" data-i18n="labelCookie">SWEET, SALTY, GONE</span>
+              <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=800&q=85" alt="A freshly baked chocolate cookie">
+              <button class="add-item" data-add="miso-cookie" type="button" aria-label="Add Miso Chocolate Cookie to your bag">+</button>
+            </div>
+            <div class="menu-card-title"><h3>Miso Chocolate Cookie</h3><span class="price-tag">₹95</span></div>
+            <p data-i18n="descCookie">Browned edges, soft middle, dark chocolate, and just a little miso.</p>
+            <button class="recipe-trigger" type="button" data-i18n="recipeButton">HOW IT'S MADE</button>
+          </article>
+          <article class="menu-card" data-category="from-the-oven">
+            <div class="menu-image menu-image-bun">
+              <span class="menu-label" data-i18n="labelBun">STILL WARM</span>
+              <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=800&q=85" alt="Golden fresh bread from the oven">
+              <button class="add-item" data-add="morning-bun" type="button" aria-label="Add Cardamom Morning Bun to your bag">+</button>
+            </div>
+            <div class="menu-card-title"><h3>Cardamom Morning Bun</h3><span class="price-tag">₹110</span></div>
+            <p data-i18n="descBun">Flaky, buttery layers rolled in toasted cardamom sugar. Every morning.</p>
+            <button class="recipe-trigger" type="button" data-i18n="recipeButton">HOW IT'S MADE</button>
+          </article>
+          <article class="menu-card" data-category="brunch">
+            <div class="menu-image menu-image-toast">
+              <span class="menu-label" data-i18n="labelToast">A VERY GOOD LUNCH</span>
+              <img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=800&q=85" alt="A colorful brunch plate made with fresh ingredients">
+              <button class="add-item" data-add="mushroom-toast" type="button" aria-label="Add Wild Mushroom Toast to your bag">+</button>
+            </div>
+            <div class="menu-card-title"><h3>Wild Mushroom Toast</h3><span class="price-tag">₹260</span></div>
+            <p data-i18n="descToast">Sourdough, garlicky local mushrooms, whipped ricotta, lemony greens.</p>
+            <button class="recipe-trigger" type="button" data-i18n="recipeButton">HOW IT'S MADE</button>
+          </article>
+          <article class="menu-card" data-category="coffee">
+            <div class="menu-image">
+              <span class="menu-label" data-i18n="labelChai">SPICED JUST RIGHT</span>
+              <img src="https://images.unsplash.com/photo-1571934811356-5cc061b6821f?auto=format&fit=crop&w=800&q=85" alt="A warm cup of Indian masala chai">
+              <button class="add-item" data-add="masala-chai" type="button" aria-label="Add House Masala Chai to your bag">+</button>
+            </div>
+            <div class="menu-card-title"><h3>House Masala Chai</h3><span class="price-tag">₹120</span></div>
+            <p data-i18n="descChai">Slow-brewed Assam tea with fresh ginger, cardamom, and warming spices.</p>
+            <button class="recipe-trigger" type="button" data-i18n="recipeButton">HOW IT'S MADE</button>
+          </article>
+          <article class="menu-card" data-category="coffee">
+            <div class="menu-image">
+              <span class="menu-label" data-i18n="labelKaapi">SOUTH INDIAN CLASSIC</span>
+              <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=800&q=85" alt="Freshly brewed South Indian filter coffee">
+              <button class="add-item" data-add="filter-kaapi" type="button" aria-label="Add South Indian Filter Kaapi to your bag">+</button>
+            </div>
+            <div class="menu-card-title"><h3>South Indian Filter Kaapi</h3><span class="price-tag">₹100</span></div>
+            <p data-i18n="descKaapi">Strong, smooth filter coffee finished the traditional way with hot milk.</p>
+            <button class="recipe-trigger" type="button" data-i18n="recipeButton">HOW IT'S MADE</button>
+          </article>
+          <article class="menu-card" data-category="brunch">
+            <div class="menu-image">
+              <span class="menu-label" data-i18n="labelAvocado">FRESH & SATISFYING</span>
+              <img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=800&q=85" alt="Avocado toast on fresh sourdough">
+              <button class="add-item" data-add="avocado-toast" type="button" aria-label="Add Avocado Sourdough Toast to your bag">+</button>
+            </div>
+            <div class="menu-card-title"><h3>Avocado Sourdough Toast</h3><span class="price-tag">₹290</span></div>
+            <p data-i18n="descAvocado">Creamy avocado, toasted sourdough, chilli flakes, and a squeeze of lime.</p>
+            <button class="recipe-trigger" type="button" data-i18n="recipeButton">HOW IT'S MADE</button>
+          </article>
+          <article class="menu-card" data-category="from-the-oven">
+            <div class="menu-image">
+              <span class="menu-label" data-i18n="labelBread">BAKED THIS MORNING</span>
+              <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=800&q=85" alt="Fresh banana bread with walnuts">
+              <button class="add-item" data-add="banana-bread" type="button" aria-label="Add Walnut Banana Bread to your bag">+</button>
+            </div>
+            <div class="menu-card-title"><h3>Walnut Banana Bread</h3><span class="price-tag">₹130</span></div>
+            <p data-i18n="descBread">Soft banana loaf with toasted walnuts. A lovely little snack with chai.</p>
+            <button class="recipe-trigger" type="button" data-i18n="recipeButton">HOW IT'S MADE</button>
+          </article>
+          <article class="menu-card" data-category="from-the-oven">
+            <div class="menu-image">
+              <span class="menu-label" data-i18n="labelOatRagi">WHOLEGRAIN & SEED</span>
+              <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=800&q=85" alt="Freshly baked oat and seed biscuits">
+              <button class="add-item" data-add="oat-ragi-biscuit" type="button" aria-label="Add Oat and Ragi Seed Biscuit to your bag">+</button>
+            </div>
+            <div class="menu-card-title"><h3>Oat &amp; Ragi Seed Biscuit</h3><span class="price-tag">₹75</span></div>
+            <p data-i18n="descOatRagi">Whole oats, ragi and flaxseed, lightly sweetened with jaggery.</p>
+            <button class="recipe-trigger" type="button" data-i18n="recipeButton">HOW IT'S MADE</button>
+          </article>
+          <article class="menu-card" data-category="from-the-oven">
+            <div class="menu-image">
+              <span class="menu-label" data-i18n="labelAlmondBiscuit">ALMOND &amp; JAGGERY</span>
+              <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=800&q=85" alt="Golden almond biscuits with jaggery">
+              <button class="add-item" data-add="almond-jaggery-biscuit" type="button" aria-label="Add Almond Jaggery Biscuit to your bag">+</button>
+            </div>
+            <div class="menu-card-title"><h3>Almond Jaggery Biscuit</h3><span class="price-tag">₹80</span></div>
+            <p data-i18n="descAlmondBiscuit">Whole-wheat biscuits with almonds and a gentle jaggery sweetness.</p>
+            <button class="recipe-trigger" type="button" data-i18n="recipeButton">HOW IT'S MADE</button>
+          </article>
+          <article class="menu-card" data-category="from-the-oven">
+            <div class="menu-image">
+              <span class="menu-label" data-i18n="labelButterBiscuit">CLASSIC CONVENTIONAL</span>
+              <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=800&q=85" alt="Classic butter biscuits">
+              <button class="add-item" data-add="classic-butter-biscuit" type="button" aria-label="Add Classic Butter Biscuit to your bag">+</button>
+            </div>
+            <div class="menu-card-title"><h3>Classic Butter Biscuit</h3><span class="price-tag">₹55</span></div>
+            <p data-i18n="descButterBiscuit">A familiar tea-time biscuit made with refined flour, sugar and butter.</p>
+            <button class="recipe-trigger" type="button" data-i18n="recipeButton">HOW IT'S MADE</button>
+          </article>
+          <article class="menu-card" data-category="from-the-oven">
+            <div class="menu-image">
+              <span class="menu-label" data-i18n="labelChocolateBiscuit">CLASSIC CONVENTIONAL</span>
+              <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=800&q=85" alt="Chocolate chip biscuits fresh from the oven">
+              <button class="add-item" data-add="chocolate-chip-biscuit" type="button" aria-label="Add Chocolate Chip Biscuit to your bag">+</button>
+            </div>
+            <div class="menu-card-title"><h3>Chocolate Chip Biscuit</h3><span class="price-tag">₹70</span></div>
+            <p data-i18n="descChocolateBiscuit">A crisp, buttery bakery biscuit with chocolate chips.</p>
+            <button class="recipe-trigger" type="button" data-i18n="recipeButton">HOW IT'S MADE</button>
+          </article>
+        </div>
+        <p class="menu-footnote"><span>✳</span> <span data-i18n="menuFootnote">Oat, almond & whole milk. Always happy to make it yours.</span></p>
+      </section>
+
+      <section class="interlude" id="story">
+        <div class="interlude-image" role="img" aria-label="A sunlit café table with coffee and a book"></div>
+        <div class="interlude-copy">
+          <p class="eyebrow" data-i18n="storyEyebrow">A PLACE TO LAND</p>
+          <h2 data-i18n-html="storyTitle">Not just a pit stop.<br><em>A little exhale.</em></h2>
+          <p data-i18n="storyDescription">We made this place for the minutes between everything. For first dates and second coffees, half-finished books, and people who know your order before you do.</p>
+          <a class="button button-outline" href="#visit"><span data-i18n="storyLink">A BIT MORE ABOUT US</span> <span aria-hidden="true">↗</span></a>
+          <span class="interlude-doodle" aria-hidden="true">✳</span>
+        </div>
+      </section>
+
+      <section class="visit-section section-pad" id="visit">
+        <div class="visit-intro">
+          <p class="eyebrow" data-i18n="visitEyebrow">PULL UP A CHAIR</p>
+          <h2 data-i18n-html="visitTitle">We'll save you<br><em>a sunny spot.</em></h2>
+          <p class="visit-description" data-i18n="visitDescription">Walk-ins always welcome. Planning a little get-together? Leave the details and we'll have the table ready.</p>
+          <div class="visit-details">
+            <div><span class="detail-icon">⌖</span><p><strong data-i18n="addressTitle">Find our little corner</strong><br>14 Willow Lane, Shimokitazawa<br>Tokyo, Japan 155-0031</p></div>
+            <div><span class="detail-icon">◷</span><p><strong data-i18n="hoursTitle">Every day, unhurried</strong><br><span data-i18n="hoursText">Monday – Sunday&nbsp; / &nbsp;7:30 am – 5 pm</span></p></div>
+            <a class="directions-link" href="https://maps.google.com/?q=Shimokitazawa+Tokyo" target="_blank" rel="noreferrer"><span data-i18n="directions">GET DIRECTIONS</span> <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <form class="reservation-form" id="reservation-form">
+          <div class="form-heading"><span data-i18n="reservationLabel">01 — YOUR LITTLE GATHERING</span><span class="form-flower">✳</span></div>
+          <h3 data-i18n="reservationTitle">Save a spot.</h3>
+          <p class="form-intro" data-i18n="reservationIntro">Tell us when and who for. We'll take it from here.</p>
+          <label for="reservation-name" data-i18n="yourName">YOUR NAME</label>
+          <input id="reservation-name" name="name" autocomplete="name" data-i18n-placeholder="reservationNamePlaceholder" placeholder="What should we call you?" required minlength="2" maxlength="80">
+          <label for="reservation-email" data-i18n="emailAddress">EMAIL ADDRESS</label>
+          <input id="reservation-email" name="email" type="email" autocomplete="email" data-i18n-placeholder="reservationEmailPlaceholder" placeholder="So we can confirm your spot" required>
+          <div class="form-row">
+            <div><label for="reservation-date" data-i18n="theDay">THE DAY</label><input id="reservation-date" name="date" type="date" required></div>
+            <div><label for="reservation-time" data-i18n="theTime">THE TIME</label><select id="reservation-time" name="time" required><option value="" data-i18n="pickTime">Pick a time</option><option>10:00</option><option>10:30</option><option>11:00</option><option>11:30</option><option>12:00</option><option>12:30</option><option>13:00</option><option>13:30</option><option>14:00</option><option>14:30</option><option>15:00</option><option>15:30</option><option>16:00</option><option>16:30</option></select></div>
+          </div>
+          <label for="reservation-guests" data-i18n="guestCount">HOW MANY OF YOU?</label>
+          <select id="reservation-guests" name="guests" required><option value="1" data-i18n="justMe">Just me</option><option value="2" selected data-i18n="twoPeople">Two, please</option><option value="3">Three</option><option value="4">Four</option><option value="5">Five</option><option value="6">Six</option><option value="7">Seven</option><option value="8">Eight</option></select>
+          <label for="reservation-note"><span data-i18n="anythingElse">ANYTHING ELSE?</span> <span class="label-optional" data-i18n="optional">OPTIONAL</span></label>
+          <textarea id="reservation-note" name="note" rows="2" maxlength="300" data-i18n-placeholder="reservationNotePlaceholder" placeholder="A birthday? A sunny-window preference?"></textarea>
+          <button class="button button-dark form-submit" type="submit"><span data-i18n="requestSpot">REQUEST MY SPOT</span> <span aria-hidden="true">↗</span></button>
+          <p class="form-footnote" data-i18n="reservationFootnote">Your request is saved. We look forward to seeing you.</p>
+        </form>
+      </section>
+
+      <section class="newsletter">
+        <span class="newsletter-mark" aria-hidden="true">m<span>✳</span></span>
+        <p class="eyebrow" data-i18n="newsletterEyebrow">A GOOD THING IN YOUR INBOX</p>
+        <h2 data-i18n-html="newsletterTitle">Little notes.<br><em>Lovely mornings.</em></h2>
+        <p data-i18n="newsletterDescription">New beans, fresh bakes, and the occasional very good playlist.</p>
+        <form class="newsletter-form" id="newsletter-form">
+          <label class="sr-only" for="newsletter-email">Your email address</label>
+          <input type="email" id="newsletter-email" data-i18n-placeholder="newsletterPlaceholder" placeholder="Your email address" required>
+          <button type="submit" aria-label="Subscribe to the newsletter"><span data-i18n="newsletterButton">COUNT ME IN</span> <span aria-hidden="true">↗</span></button>
+        </form>
+        <span class="newsletter-note" data-i18n="newsletterNote">OCCASIONAL CAFÉ NOTES. UNSUBSCRIBE ANY TIME.</span>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="wordmark footer-wordmark" href="#home"><span class="wordmark-icon">n<span>✳</span></span><span>NIRA TECH</span></a>
+      <span data-i18n="footerMade">A CAFÉ BY MORROW & MOSS · POWERED BY NIRA TECH</span>
+      <div><a href="#menu" data-i18n="footerMenu">THE MENU</a><a href="#visit" data-i18n="footerVisit">COME BY</a><a href="mailto:hello@morrowandmoss.example" data-i18n="footerHello">SAY HELLO</a></div>
+      <span><span data-i18n="copyright">© NIRA TECH</span> <span class="current-year"></span></span>
+    </footer>
+
+    <div class="overlay" id="auth-overlay" hidden>
+      <section class="dialog auth-dialog" role="dialog" aria-modal="true" aria-labelledby="auth-title">
+        <button class="dialog-close" type="button" aria-label="Close sign in">×</button>
+        <span class="dialog-mark">n<span>✳</span></span>
+        <p class="eyebrow">YOUR LITTLE CORNER</p>
+        <h2 id="auth-title">Good to see<br><em>you again.</em></h2>
+        <div class="auth-tabs" role="tablist">
+          <button class="auth-tab is-active" id="login-tab" type="button" role="tab" aria-selected="true" data-auth-mode="login">SIGN IN</button>
+          <button class="auth-tab" id="signup-tab" type="button" role="tab" aria-selected="false" data-auth-mode="signup">MAKE AN ACCOUNT</button>
+          <button class="auth-tab" type="button" role="tab" aria-selected="false" data-auth-mode="guest">QUICK ORDER</button>
+        </div>
+        <form id="auth-form">
+          <div class="auth-name-field" hidden><label for="auth-name">YOUR NAME</label><input id="auth-name" name="name" autocomplete="name" minlength="2" maxlength="80" placeholder="What should we call you?"></div>
+          <div class="auth-standard-fields">
+            <label for="auth-email">EMAIL ADDRESS</label>
+            <input id="auth-email" name="email" type="email" autocomplete="email" required placeholder="you@example.com">
+            <label for="auth-password">PASSWORD</label>
+            <input id="auth-password" name="password" type="password" autocomplete="current-password" required minlength="8" maxlength="128" placeholder="At least 8 characters">
+          </div>
+          <div class="guest-fields" hidden>
+            <label for="guest-age">YOUR AGE</label>
+            <input id="guest-age" name="age" type="number" min="1" max="120" inputmode="numeric" placeholder="Your age">
+            <label for="guest-phone">PHONE NUMBER</label>
+            <input id="guest-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" maxlength="20" placeholder="+91 98765 43210">
+            <p class="guest-note">We'll use your number for pickup order updates.</p>
+          </div>
+          <p class="auth-error" aria-live="polite"></p>
+          <button class="button button-dark form-submit" type="submit"><span class="auth-submit-label">SIGN IN</span><span aria-hidden="true">↗</span></button>
+        </form>
+      </section>
+    </div>
+
+    <div class="overlay language-overlay" id="language-overlay">
+      <section class="dialog language-dialog" role="dialog" aria-modal="true" aria-labelledby="language-title">
+        <span class="dialog-mark">m<span>✳</span></span>
+        <p class="eyebrow">NIRA TECH · MORROW & MOSS</p>
+        <h2 id="language-title">Choose your<br><em>language.</em></h2>
+        <p class="language-intro">Pick a language to explore the café. You can change it any time.</p>
+        <div class="language-options">
+          <button type="button" class="button button-dark" data-language="en">English <span aria-hidden="true">↗</span></button>
+          <button type="button" class="button button-outline" data-language="hi">हिन्दी <span aria-hidden="true">↗</span></button>
+          <button type="button" class="button button-outline" data-language="ta">தமிழ் <span aria-hidden="true">↗</span></button>
+          <button type="button" class="button button-outline" data-language="te">తెలుగు <span aria-hidden="true">↗</span></button>
+          <button type="button" class="button button-outline" data-language="ml">മലയാളം <span aria-hidden="true">↗</span></button>
+        </div>
+      </section>
+    </div>
+
+    <div class="overlay" id="recipe-overlay" hidden>
+      <section class="dialog recipe-dialog" role="dialog" aria-modal="true" aria-labelledby="recipe-title">
+        <button class="dialog-close" type="button" aria-label="Close recipe">×</button>
+        <p class="eyebrow" data-i18n="recipeEyebrow">FROM OUR KITCHEN</p>
+        <h2 id="recipe-title"></h2>
+        <p class="recipe-price"></p>
+        <h3 data-i18n="ingredientsLabel">INGREDIENTS</h3>
+        <p class="recipe-ingredients"></p>
+        <h3 data-i18n="methodLabel">HOW WE MAKE IT</h3>
+        <p class="recipe-method"></p>
+      </section>
+    </div>
+
+    <div class="overlay" id="cart-overlay" hidden>
+      <section class="dialog cart-dialog" role="dialog" aria-modal="true" aria-labelledby="cart-title">
+        <button class="dialog-close" type="button" aria-label="Close bag">×</button>
+        <p class="eyebrow">GOOD THINGS, COMING RIGHT UP</p>
+        <h2 id="cart-title" data-i18n-html="cartTitle">Your little <em>bag.</em></h2>
+        <div class="cart-items"></div>
+        <div class="cart-total"><span data-i18n="cartTotal">A VERY GOOD TOTAL</span><strong>₹0</strong></div>
+        <p class="cart-message" aria-live="polite"></p>
+        <button class="button button-dark checkout-button" type="button"><span data-i18n="checkout">PLACE MY ORDER</span> <span aria-hidden="true">↗</span></button>
+        <p class="cart-footnote" data-i18n="pickupFootnote">Pickup at the counter · Made fresh when you order</p>
+      </section>
+    </div>
+
+    <div class="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
